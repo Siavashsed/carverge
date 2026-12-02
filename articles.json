@@ -549,5 +549,43 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "The Best Long-Term Reliability Data Points Straight at Boring Cars",
+    "slug": "cars-best-long-term-reliability-data",
+    "meta_description": "Which cars have the best long-term reliability data? Toyota and Lexus lead, but the real answer depends on how you read the numbers. Here's how I do it.",
+    "date": "December 02, 2026",
+    "date_iso": "2026-12-02",
+    "author": "Ryan Scott",
+    "image": "https://images.pexels.com/photos/7565174/pexels-photo-7565174.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "jdpower.com",
+      "iseecars.com",
+      "consumerreports.org",
+      "nhtsa.gov"
+    ],
+    "posted_iso": "2026-12-02",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "The 2021 Chip Shortage Turned a Used Car Into an Appreciating Asset",
+    "slug": "2021-chip-shortage-used-car-prices",
+    "meta_description": "In 2021 the chip shortage pushed used car prices up 37 percent. Here's what it did to buyers, dealers and trade-ins, and how to buy smarter now.",
+    "date": "January 28, 2021",
+    "date_iso": "2021-01-28",
+    "author": "James Carr",
+    "image": "https://images.pexels.com/photos/5231173/pexels-photo-5231173.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "bls.gov",
+      "alixpartners.com",
+      "kbb.com"
+    ],
+    "posted_iso": "2026-12-02",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
