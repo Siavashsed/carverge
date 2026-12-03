@@ -587,5 +587,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Smooth Driving Beats Every Fuel Saving Gadget I've Ever Tested",
+    "slug": "driving-techniques-fuel-economy-tire-life",
+    "meta_description": "Driving techniques that improve fuel economy and tire life, backed by EPA data and my own test loops. Smooth inputs and correct pressure do most of the work.",
+    "date": "December 03, 2026",
+    "date_iso": "2026-12-03",
+    "author": "Ryan Scott",
+    "image": "https://images.pexels.com/photos/36259725/pexels-photo-36259725.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "fueleconomy.gov",
+      "nhtsa.gov"
+    ],
+    "posted_iso": "2026-12-03",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
