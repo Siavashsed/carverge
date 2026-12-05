@@ -622,5 +622,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Three Years In, My EV's Real Bill Wasn't Where I Expected",
+    "slug": "real-cost-of-ev-ownership-after-3-years",
+    "meta_description": "The real cost of EV ownership after 3 years: tires, insurance, charging and depreciation, with actual numbers from my own driveway.",
+    "date": "December 05, 2026",
+    "date_iso": "2026-12-05",
+    "author": "Ryan Scott",
+    "image": "https://images.pexels.com/photos/9799757/pexels-photo-9799757.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "consumerreports.org",
+      "irs.gov",
+      "geotab.com"
+    ],
+    "posted_iso": "2026-12-05",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
