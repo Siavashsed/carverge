@@ -640,5 +640,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Get the Battery Health Number Before You Test Drive a Used EV",
+    "slug": "evaluate-used-ev-before-buying",
+    "meta_description": "Evaluating a used EV comes down to battery state of health, a real charging test, and warranty paperwork. Here's the checklist I use before I buy.",
+    "date": "December 06, 2026",
+    "date_iso": "2026-12-06",
+    "author": "James Carr",
+    "image": "",
+    "outbound_links": [
+      "geotab.com",
+      "afdc.energy.gov",
+      "nhtsa.gov"
+    ],
+    "posted_iso": "2026-12-06",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
