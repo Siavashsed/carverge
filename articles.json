@@ -658,5 +658,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Three Questions Settle Hybrid vs EV vs Gas Faster Than Any Spreadsheet",
+    "slug": "hybrid-ev-gas-three-question-test",
+    "meta_description": "Hybrid vs full EV vs gas: a decision framework built on where you park, how far you drive and how long you keep the car.",
+    "date": "December 07, 2026",
+    "date_iso": "2026-12-07",
+    "author": "Jake Morrison",
+    "image": "https://images.pexels.com/photos/12828659/pexels-photo-12828659.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "eia.gov",
+      "fueleconomy.gov",
+      "consumerreports.org"
+    ],
+    "posted_iso": "2026-12-07",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
