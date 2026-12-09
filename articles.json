@@ -694,5 +694,41 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Only a Handful of Dashboard Warning Lights Mean Pull Over Now",
+    "slug": "dashboard-warning-lights-which-cant-wait",
+    "meta_description": "Most dashboard warning lights can wait a few days. Here's how to tell which ones can't, what each color means, and what to do in the first 60 seconds.",
+    "date": "December 09, 2026",
+    "date_iso": "2026-12-09",
+    "author": "Fiona Walsh",
+    "image": "https://images.pexels.com/photos/19881087/pexels-photo-19881087.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "fueleconomy.gov",
+      "nhtsa.gov"
+    ],
+    "posted_iso": "2026-12-09",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Washington Just Ordered Every New Car to Brake for You",
+    "slug": "nhtsa-automatic-emergency-braking-rule-2024-2",
+    "meta_description": "NHTSA's April 2024 rule makes automatic emergency braking mandatory on every new car by 2029. Here's what it fixes, what it risks, and what to check now.",
+    "date": "December 04, 2024",
+    "date_iso": "2024-12-04",
+    "author": "James Carr",
+    "image": "",
+    "outbound_links": [
+      "nhtsa.gov",
+      "iihs.org",
+      "autosinnovate.org"
+    ],
+    "posted_iso": "2026-12-09",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
