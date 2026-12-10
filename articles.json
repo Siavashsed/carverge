@@ -730,5 +730,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Red Means Stop, Amber Means Schedule It: Car Warning Lights Decoded",
+    "slug": "car-warning-lights-stop-or-wait",
+    "meta_description": "Car warning lights decoded: which ones mean pull over now and which ones can wait a week. Real costs, real mistakes, and a simple colour rule.",
+    "date": "December 10, 2026",
+    "date_iso": "2026-12-10",
+    "author": "James Carr",
+    "image": "https://images.pexels.com/photos/37147622/pexels-photo-37147622.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "nhtsa.gov",
+      "fueleconomy.gov",
+      "newsroom.aaa.com"
+    ],
+    "posted_iso": "2026-12-10",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
