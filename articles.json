@@ -748,5 +748,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Tires Are Done at 4/32, Not the Penny Test's 2/32",
+    "slug": "choose-right-tires-when-to-replace",
+    "meta_description": "How to choose the right tires and know when to replace them: tread depth, tire age, UTQG ratings and the real wet-braking cost of waiting too long.",
+    "date": "December 11, 2026",
+    "date_iso": "2026-12-11",
+    "author": "Jake Morrison",
+    "image": "https://images.pexels.com/photos/5043065/pexels-photo-5043065.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "newsroom.aaa.com",
+      "nhtsa.gov",
+      "consumerreports.org"
+    ],
+    "posted_iso": "2026-12-11",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
