@@ -766,5 +766,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your EV Battery Loses 2% a Year. Your Habits Decide the Rest",
+    "slug": "ev-battery-health-degradation-warranty",
+    "meta_description": "EV battery health explained: how fast packs really degrade, what the warranty covers, and the charging habits that add years to your battery.",
+    "date": "December 12, 2026",
+    "date_iso": "2026-12-12",
+    "author": "James Carr",
+    "image": "https://images.pexels.com/photos/27355839/pexels-photo-27355839.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "geotab.com",
+      "afdc.energy.gov",
+      "batteryuniversity.com"
+    ],
+    "posted_iso": "2026-12-12",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
