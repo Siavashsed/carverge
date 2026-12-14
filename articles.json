@@ -784,5 +784,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Dashboard Warning Lights Follow a Flashing Rule Most Drivers Never Learn",
+    "slug": "dashboard-warning-lights-when-to-stop",
+    "meta_description": "Red means stop, amber means schedule it, and flashing changes everything. Here's how to read dashboard warning lights and when to pull over.",
+    "date": "December 14, 2026",
+    "date_iso": "2026-12-14",
+    "author": "Aurora Bennett",
+    "image": "https://images.pexels.com/photos/12900191/pexels-photo-12900191.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "nhtsa.gov",
+      "newsroom.aaa.com"
+    ],
+    "posted_iso": "2026-12-14",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
