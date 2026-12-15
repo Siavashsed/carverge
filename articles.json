@@ -801,5 +801,24 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Home EV Charging Is Cheap. Your Electrical Panel Is the Catch",
+    "slug": "home-ev-charging-costs-installation",
+    "meta_description": "What home EV charging really costs: equipment, installation quotes, panel limits and the Level 1 option most drivers overlook. Real numbers inside.",
+    "date": "December 15, 2026",
+    "date_iso": "2026-12-15",
+    "author": "Jake Morrison",
+    "image": "",
+    "outbound_links": [
+      "eia.gov",
+      "afdc.energy.gov",
+      "irs.gov",
+      "bts.gov"
+    ],
+    "posted_iso": "2026-12-15",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
