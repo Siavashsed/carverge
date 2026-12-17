@@ -820,5 +820,41 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Extended Warranties Mostly Lose You Money, Except in These Cases",
+    "slug": "extended-warranties-when-they-pay-off",
+    "meta_description": "Extended warranties rarely pay off, but a few cases do. An engineer explains the math, the fine print, and when a service contract is worth buying.",
+    "date": "December 17, 2026",
+    "date_iso": "2026-12-17",
+    "author": "James Carr",
+    "image": "https://images.pexels.com/photos/190539/pexels-photo-190539.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "consumer.ftc.gov",
+      "consumerreports.org",
+      "geotab.com"
+    ],
+    "posted_iso": "2026-12-17",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Tesla's Shattered Windows Aren't the Cybertruck's Real Problem",
+    "slug": "tesla-cybertruck-reveal-2019-reaction",
+    "meta_description": "Tesla's Cybertruck reveal broke two windows on stage. The bigger story is a $39,900 price, a stainless body, and a truck market that just got nervous.",
+    "date": "December 04, 2019",
+    "date_iso": "2019-12-04",
+    "author": "Ryan Scott",
+    "image": "",
+    "outbound_links": [
+      "kbb.com",
+      "reuters.com"
+    ],
+    "posted_iso": "2026-12-17",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
