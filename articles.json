@@ -856,5 +856,24 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Buying a Car Online Works, Until Delivery Day Goes Sideways",
+    "slug": "buy-car-online-delivery-day-checks",
+    "meta_description": "Buying a car online saves hours and often money, but the delivery day inspection decides whether it was a smart move. Here's my checklist.",
+    "date": "December 21, 2026",
+    "date_iso": "2026-12-21",
+    "author": "James Carr",
+    "image": "https://images.pexels.com/photos/6169013/pexels-photo-6169013.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "reuters.com",
+      "nhtsa.gov",
+      "carvana.com",
+      "coxautoinc.com"
+    ],
+    "posted_iso": "2026-12-21",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
