@@ -875,5 +875,24 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Timing Chain Isn't Lifetime, and Your Belt Won't Warn You",
+    "slug": "timing-belt-vs-timing-chain-costs",
+    "meta_description": "Timing belt vs timing chain: failure signs, service intervals and real repair costs, plus which one I'd rather own past 100,000 miles.",
+    "date": "December 22, 2026",
+    "date_iso": "2026-12-22",
+    "author": "James Carr",
+    "image": "https://images.pexels.com/photos/10490609/pexels-photo-10490609.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "gates.com",
+      "owners.honda.com",
+      "nhtsa.gov",
+      "repairpal.com"
+    ],
+    "posted_iso": "2026-12-22",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
