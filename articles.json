@@ -894,5 +894,43 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "The Used Car Inspection That Starts Before You See the Car",
+    "slug": "how-to-inspect-used-car",
+    "meta_description": "Inspect a used car in order: VIN checks, cold start, body, test drive, then a paid mechanic. Here's what I look for and when I walk.",
+    "date": "December 24, 2026",
+    "date_iso": "2026-12-24",
+    "author": "James Carr",
+    "image": "https://images.pexels.com/photos/8985611/pexels-photo-8985611.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "nhtsa.gov",
+      "nicb.org",
+      "consumer.ftc.gov",
+      "geotab.com"
+    ],
+    "posted_iso": "2026-12-24",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Your $7,500 EV Credit Just Moved to the Dealer's Desk",
+    "slug": "ev-tax-credit-point-of-sale-2024",
+    "meta_description": "January 2024 made the $7,500 EV tax credit an instant discount. Fewer cars qualify, and one income mistake can cost you.",
+    "date": "January 31, 2024",
+    "date_iso": "2024-01-31",
+    "author": "James Carr",
+    "image": "https://images.pexels.com/photos/29566906/pexels-photo-29566906.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "irs.gov",
+      "fueleconomy.gov",
+      "coxautoinc.com"
+    ],
+    "posted_iso": "2026-12-24",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
