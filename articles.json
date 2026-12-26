@@ -932,5 +932,24 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Car's Biggest Bill Is the One You Never See",
+    "slug": "real-cost-of-car-ownership",
+    "meta_description": "The real cost of car ownership is depreciation, insurance, fuel and repairs. Here's how an engineer would budget each before you buy.",
+    "date": "December 26, 2026",
+    "date_iso": "2026-12-26",
+    "author": "James Carr",
+    "image": "https://images.pexels.com/photos/8052219/pexels-photo-8052219.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "newsroom.aaa.com",
+      "iseecars.com",
+      "bls.gov",
+      "eia.gov"
+    ],
+    "posted_iso": "2026-12-26",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
