@@ -951,5 +951,24 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "DIY Car Maintenance Starts With a $17 Filter, Not Oil",
+    "slug": "diy-car-maintenance-start-with-filters",
+    "meta_description": "DIY car maintenance that cuts shop bills: start with filters, wipers and tire pressure. Oil changes come later, and some jobs aren't worth it.",
+    "date": "December 27, 2026",
+    "date_iso": "2026-12-27",
+    "author": "Jake Morrison",
+    "image": "",
+    "outbound_links": [
+      "newsroom.aaa.com",
+      "fueleconomy.gov",
+      "epa.gov",
+      "consumer.ftc.gov"
+    ],
+    "posted_iso": "2026-12-27",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
