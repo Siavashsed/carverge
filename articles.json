@@ -989,5 +989,25 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Toyota Wins the Reliability Data. Your Exact Car Might Not.",
+    "slug": "most-reliable-cars-long-term-data",
+    "meta_description": "Which cars have the best long-term reliability data? Toyota and Lexus lead, but model year and powertrain can matter more than the badge.",
+    "date": "December 29, 2026",
+    "date_iso": "2026-12-29",
+    "author": "James Carr",
+    "image": "https://images.pexels.com/photos/4315575/pexels-photo-4315575.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "consumerreports.org",
+      "jdpower.com",
+      "nhtsa.gov",
+      "geotab.com",
+      "irs.gov"
+    ],
+    "posted_iso": "2026-12-29",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
