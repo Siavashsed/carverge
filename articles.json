@@ -1009,5 +1009,26 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Sell Your Car When One Repair Predicts the Next Three",
+    "slug": "repairs-that-mean-sell-your-car",
+    "meta_description": "Which common repairs mean it's time to sell your car? An engineer explains the ones worth fixing, the ones that aren't, and how to tell.",
+    "date": "December 30, 2026",
+    "date_iso": "2026-12-30",
+    "author": "James Carr",
+    "image": "https://images.pexels.com/photos/39823759/pexels-photo-39823759.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "nhtsa.gov",
+      "epa.gov",
+      "recurrentauto.com",
+      "newsroom.aaa.com",
+      "spglobal.com",
+      "kbb.com"
+    ],
+    "posted_iso": "2026-12-30",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
