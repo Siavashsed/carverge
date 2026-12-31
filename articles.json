@@ -1030,5 +1030,45 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Right Foot Is Burning Gas and Eating Your Tires",
+    "slug": "right-foot-fuel-economy-tire-wear",
+    "meta_description": "Driving techniques that improve fuel economy and tire life: smoother inputs, lower highway speed and a five minute pressure check.",
+    "date": "December 31, 2026",
+    "date_iso": "2026-12-31",
+    "author": "Fiona Walsh",
+    "image": "https://images.pexels.com/photos/6872175/pexels-photo-6872175.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "fueleconomy.gov",
+      "nhtsa.gov",
+      "nap.nationalacademies.org"
+    ],
+    "posted_iso": "2026-12-31",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "BMW Wants $18 a Month for Seats You Already Own",
+    "slug": "bmw-heated-seat-subscription-2022",
+    "meta_description": "BMW's heated seat subscription puts a monthly fee on hardware already in your car. Here's the 2022 math, the backlash and what to check.",
+    "date": "October 28, 2022",
+    "date_iso": "2022-10-28",
+    "author": "James Carr",
+    "image": "https://images.pexels.com/photos/9452141/pexels-photo-9452141.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "theverge.com",
+      "investor.gm.com",
+      "stellantis.com",
+      "tesla.com",
+      "coxautoinc.com",
+      "njleg.state.nj.us"
+    ],
+    "posted_iso": "2026-12-31",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
