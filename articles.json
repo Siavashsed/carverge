@@ -1070,5 +1070,26 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your EV Saves $1,900 in Fuel, Then Depreciation Sends the Bill",
+    "slug": "real-ev-cost-after-three-years",
+    "meta_description": "The real cost of EV ownership after 3 years: cheap home charging and light maintenance, offset by depreciation, tires, fees and insurance.",
+    "date": "January 01, 2027",
+    "date_iso": "2027-01-01",
+    "author": "James Carr",
+    "image": "https://images.pexels.com/photos/37576194/pexels-photo-37576194.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "newsroom.aaa.com",
+      "eia.gov",
+      "advocacy.consumerreports.org",
+      "iseecars.com",
+      "ncsl.org",
+      "tesla.com"
+    ],
+    "posted_iso": "2027-01-01",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
